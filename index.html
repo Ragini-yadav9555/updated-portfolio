@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ragini Yadav - MERN Stack Developer Portfolio. Explore my skills, services, and projects."
+    />
+    <title>Ragini Yadav | MERN Stack Developer</title>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Font Awesome Icons -->
+    <script
+      src="https://kit.fontawesome.com/34fa688c29.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+
+  <body>
+    <!-- ===================== HEADER / HERO ===================== -->
+    <div id="header">
+      <div class="container">
+        <!-- Navigation -->
+        <nav aria-label="Main navigation">
+          <!-- Hamburger Menu (mobile) -->
+          <button
+            id="hamburger"
+            class="hamburger"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-menu"
+          >
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+          </button>
+
+          <!-- Nav Links -->
+          <ul id="nav-menu" role="menubar">
+            <li role="none"><a href="#header" role="menuitem">Home</a></li>
+            <li role="none"><a href="#about" role="menuitem">About</a></li>
+            <li role="none">
+              <a href="#projects" role="menuitem">Projects</a>
+            </li>
+            <li role="none"><a href="#contact" role="menuitem">Contact</a></li>
+          </ul>
+
+          <!-- Dark Mode Toggle -->
+          <button
+            id="theme-toggle"
+            class="theme-toggle"
+            aria-label="Toggle dark/light mode"
+            title="Toggle dark/light mode"
+          >
+            <i class="fa-solid fa-moon" id="theme-icon" aria-hidden="true"></i>
+          </button>
+        </nav>
+
+        <!-- Hero Content: text left, image right -->
+        <div class="hero-content">
+          <!-- Left: text -->
+          <div class="header-text">
+            <h1>Hi, I'm <span>Ragini Yadav</span></h1>
+            <h2>MERN Stack Developer</h2>
+
+            <p>
+              Aspiring Software Engineer and MERN Stack Developer passionate
+              about building modern web applications and solving real-world
+              problems. Continuously enhancing my skills in Data Structures and
+              Algorithms (DSA) and exploring new technologies. Currently seeking
+              internship opportunities to apply my knowledge, contribute to
+              impactful projects, and grow as a developer.
+            </p>
+
+            <div class="hero-actions">
+              <a
+                href="images/Ragini_Yadav_Resume.pdf"
+                class="btn btn2"
+                download
+                aria-label="Download Ragini Yadav Resume"
+              >
+                <i class="fa-solid fa-download" aria-hidden="true"></i> Download
+                Resume
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: circular profile image -->
+          <div class="hero-img-wrapper" aria-hidden="false">
+            <div class="hero-img-ring">
+              <img
+                src="images/profile.jpg"
+                alt="Ragini Yadav — MERN Stack Developer"
+                class="hero-img"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- /#header -->
+
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-content">
+          <!-- About Content — full width now that image is in hero -->
+          <div class="col2">
+            <h2 id="about-title" class="sub-title">About Me</h2>
+            <p>
+              Aspiring Software Engineer and MERN Stack Developer with
+              experience in building responsive web applications and RESTful
+              APIs. Passionate about creating scalable solutions, solving
+              real-world problems, and continuously improving my skills in Data
+              Structures & Algorithms. Currently seeking internship
+              opportunities to gain industry experience and contribute to
+              impactful projects.
+            </p>
+
+            <!-- Tab Navigation -->
+            <div class="tab-title" role="tablist" aria-label="About sections">
+              <p
+                class="tab-links active-link"
+                role="tab"
+                aria-selected="true"
+                aria-controls="Skills"
+                tabindex="0"
+                onclick="openTab('Skills', this)"
+                onkeydown="handleTabKey(event, 'Skills', this)"
+              >
+                Skills
+              </p>
+              <p
+                class="tab-links"
+                role="tab"
+                aria-selected="false"
+                aria-controls="Experience"
+                tabindex="0"
+                onclick="openTab('Experience', this)"
+                onkeydown="handleTabKey(event, 'Experience', this)"
+              >
+                Experience
+              </p>
+              <p
+                class="tab-links"
+                role="tab"
+                aria-selected="false"
+                aria-controls="Education"
+                tabindex="0"
+                onclick="openTab('Education', this)"
+                onkeydown="handleTabKey(event, 'Education', this)"
+              >
+                Education
+              </p>
+            </div>
+
+            <!-- Tab: Skills -->
+            <div
+              class="tab-contents active-tab"
+              id="Skills"
+              role="tabpanel"
+              aria-labelledby="tab-skills"
+            >
+              <ul>
+                <li>
+                  <span> Frontend Technologies</span><br />HTML5, CSS3,
+                  JavaScript, Bootstrap, Tailwind CSS, Material UI & React.js
+                </li>
+                <li>
+                  <span>Backend Technologies</span><br />Node.js, Express.js,
+                  RESTful API & EJS
+                </li>
+                <li>
+                  <span> Databases</span><br />
+                  MySQL & MongoDB
+                </li>
+                <li>
+                  <span> Programming Languages</span><br />
+                  C Language & JavaScript
+                </li>
+                <li>
+                  <span> Tools & Platforms</span><br />
+                  Git, GitHub, VS Code & Postman
+                </li>
+                <li>
+                  <span>Deployment Tools </span><br />
+
+                  Vercel, Netlify & Render
+                </li>
+                <li>
+                  <span>Currently Learning </span><br />
+                  DSA & AI Tools
+                </li>
+              </ul>
+            </div>
+
+            <!-- Tab: Experience -->
+            <div
+              class="tab-contents"
+              id="Experience"
+              role="tabpanel"
+              aria-labelledby="tab-experience"
+            >
+              <p>
+                <span><b>Techpile Technology Pvt. Ltd., Lucknow</b></span>
+                <br />
+                Worked on MERN Stack projects in a professional development
+                environment. Built RecruiteX, a full-stack job portal featuring
+                authentication, job posting, job search & filtering, applicant
+                management, recruiter/candidate dashboards, REST APIs, and
+                responsive design. Enhanced skills in React.js, Node.js,
+                Express.js, MongoDB, debugging, and industry best practices.
+              </p>
+            </div>
+
+            <!-- Tab: Education -->
+            <div
+              class="tab-contents"
+              id="Education"
+              role="tabpanel"
+              aria-labelledby="tab-education"
+            >
+              <ul>
+                <li>
+                  <span>2025 – 2028</span><br />
+                  Pursuing B.Tech in Computer Science & Engineering — Lucknow
+                  University
+                </li>
+                <li>
+                  <span>2022 – 2025</span><br />
+                  Diploma in Information Technology — Govt. Girls' Polytechnic
+                  Varanasi
+                </li>
+                <li>
+                  <span>2022</span><br />12th (Intermediate) — R.K. Mission
+                  School, Ballia
+                </li>
+                <li>
+                  <span>2020</span><br />10th (High School) — R.K. Mission
+                  School, Ballia
+                </li>
+              </ul>
+            </div>
+
+            <!-- Resume & Social Links -->
+            <div class="profile-actions">
+              <a
+                href="images/Ragini_Yadav_Resume.pdf"
+                class="btn btn2"
+                download
+                aria-label="Download Ragini Yadav Resume"
+              >
+                <i class="fa-solid fa-download" aria-hidden="true"></i> Download
+                Resume
+              </a>
+              <div class="social-icons" aria-label="Social media links">
+                <a
+                  href="https://github.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="GitHub profile"
+                  ><i class="fa-brands fa-github" aria-hidden="true"></i
+                ></a>
+                <a
+                  href="https://in.linkedin.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn profile"
+                  ><i class="fa-brands fa-linkedin" aria-hidden="true"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <!-- /.col2 -->
+        </div>
+        <!-- /.about-content -->
+      </div>
+    </section>
+    <!-- /#about -->
+
+    <!-- ===================== SERVICES ===================== -->
+    <!-- <section id="services" aria-labelledby="services-title">
+      <div class="container">
+        <h2 id="services-title" class="sub-title">My Services</h2>
+        <div class="services-list">
+          <article class="service-card">
+            <i class="fa-solid fa-code" aria-hidden="true"></i>
+            <h3>Web Design</h3>
+            <p>
+              Creating modern, accessible, and visually appealing web interfaces
+              with a focus on user experience and clean design principles.
+            </p>
+            <a href="#contact" aria-label="Learn more about Web Design service"
+              >Learn more</a
+            >
+          </article>
+
+          <article class="service-card">
+            <i class="fa-solid fa-server" aria-hidden="true"></i>
+            <h3>Backend Development</h3>
+            <p>
+              Building robust server-side applications using Node.js, Express,
+              and MongoDB with secure REST APIs and efficient data management.
+            </p>
+            <a
+              href="#contact"
+              aria-label="Learn more about Backend Development service"
+              >Learn more</a
+            >
+          </article>
+
+          <article class="service-card">
+            <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+            <h3>Frontend Development</h3>
+            <p>
+              Developing responsive, interactive user interfaces using React.js,
+              HTML5, CSS3, and modern JavaScript with performance in mind.
+            </p>
+            <a
+              href="#contact"
+              aria-label="Learn more about Frontend Development service"
+              >Learn more</a
+            >
+          </article>
+        </div>
+      </div>
+    </section> -->
+    <!-- /#services -->
+
+    <!-- ===================== PORTFOLIO ===================== -->
+    <section id="projects" aria-labelledby="portfolio-title">
+      <div class="container">
+        <h2 id="portfolio-title" class="sub-title">My Projects</h2>
+        <div class="work-list">
+          <div class="work">
+            <img src="images/amazon.png" alt="E-commerce Website" />
+            <div class="layer">
+              <h3>Amazon UI</h3>
+              <p>
+                The project replicates key UI elements such as the navigation
+                bar, hero section, product categories, and footer.
+              </p>
+              <a
+                href="https://amazon-clone-jedu.vercel.app/"
+                aria-label="View E-commerce Website"
+                ><i
+                  class="fa-solid fa-arrow-up-right-from-square"
+                  aria-hidden="true"
+                ></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="work">
+            <img src="images/spotify.png" alt="Music Website" />
+            <div class="layer">
+              <h3>Music Website</h3>
+              <p>
+                The project replicates key Spotify features including a sidebar
+                navigation menu, music player controls, playlists, trending
+                sections.
+              </p>
+              <a
+                href="https://spotify-clone-mauve-mu-33.vercel.app/"
+                aria-label="View Music Website"
+                ><i
+                  class="fa-solid fa-arrow-up-right-from-square"
+                  aria-hidden="true"
+                ></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="work">
+            <img src="images/photo.png" alt="Photograhy" />
+            <div class="layer">
+              <h3>Photograhy Website</h3>
+              <p>
+                A responsive photography website interface featuring an animated
+                sidebar menu, navigation links, social media icons, and smooth
+                CSS transitions.
+              </p>
+              <a
+                href="https://photography-xi-one.vercel.app/"
+                aria-label="View Photograhy Website"
+                ><i
+                  class="fa-solid fa-arrow-up-right-from-square"
+                  aria-hidden="true"
+                ></i
+              ></a>
+            </div>
+          </div>
+          <div class="work">
+            <img src="images/rock.png" alt="Rock Paper Scissors Game" />
+            <div class="layer">
+              <h3>Rock Paper Scissors Game</h3>
+              <p>
+                The game featuring real-time score tracking, random computer
+                moves, and dynamic result updates.
+              </p>
+              <a
+                href="https://rock-paper-scissors-beta-azure.vercel.app/"
+                aria-label="Play Rock Paper Scissors Game"
+                ><i
+                  class="fa-solid fa-arrow-up-right-from-square"
+                  aria-hidden="true"
+                ></i
+              ></a>
+            </div>
+          </div>
+          <div class="work">
+            <img src="images/tic.png" alt="Rock Paper Scissors" />
+            <div class="layer">
+              <h3>Tic Tac Toe Game</h3>
+              <p>
+                The application features two-player gameplay, automatic winner
+                detection & game reset functionality.
+              </p>
+              <a
+                href="https://tic-tac-toe-nine-livid.vercel.app/"
+                aria-label="Play Tic Tac Toe Game"
+                ><i
+                  class="fa-solid fa-arrow-up-right-from-square"
+                  aria-hidden="true"
+                ></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <a
+          href="https://github.com/Ragini-yadav9555?tab=repositories"
+          class="btn"
+          aria-label="See more portfolio projects"
+          >See More</a
+        >
+      </div>
+    </section>
+    <!-- /#portfolio -->
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="row">
+          <!-- Contact Info -->
+          <div class="contact-left">
+            <h2 id="contact-title" class="sub-title">Contact Me</h2>
+            <p>
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i
+              ><a href="mailto:raginiy283@gmail.com">raginiy283@gmail.com</a>
+            </p>
+            <p>
+              <i class="fa-solid fa-square-phone" aria-hidden="true"></i
+              ><a href="tel:+919555014332">+91 9555014332</a>
+            </p>
+
+            <div class="social-icons" aria-label="Social media links">
+              <a
+                href="https://www.linkedin.com/in/ragini-yadav-5939a4307/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn profile"
+                ><i class="fa-brands fa-linkedin" aria-hidden="true"></i
+              ></a>
+              <a
+                href="https://github.com/Ragini-yadav9555"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub profile"
+                ><i class="fa-brands fa-github" aria-hidden="true"></i
+              ></a>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-right">
+            <form id="contact-form" novalidate aria-label="Contact form">
+              <label for="contact-name" class="sr-only">Your Name</label>
+              <input
+                id="contact-name"
+                type="text"
+                name="Name"
+                placeholder="Enter Your Name..."
+                required
+                autocomplete="name"
+              />
+
+              <label for="contact-email" class="sr-only">Your Email</label>
+              <input
+                id="contact-email"
+                type="email"
+                name="Email"
+                placeholder="Your Email..."
+                required
+                autocomplete="email"
+              />
+
+              <label for="contact-message" class="sr-only">Your Message</label>
+              <textarea
+                id="contact-message"
+                name="Message"
+                rows="6"
+                placeholder="Your Message..."
+                required
+              ></textarea>
+
+              <button type="submit" class="btn btn2">
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                Submit
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <footer class="copyright" role="contentinfo">
+        <p>
+          Copyright &copy; <span id="year"></span> Ragini Yadav — Made with
+          <i class="fa-solid fa-heart" aria-hidden="true"></i> love
+        </p>
+      </footer>
+    </section>
+    <!-- /#contact -->
+
+    <!-- External JavaScript -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
